@@ -1,0 +1,9 @@
+Sleep Disorder distribution:
+Sleep Disorder
+Sleep Apnea    78
+Name: count, dtype: int64
+
+Target distribution:
+sleep_apnea
+1    78
+Name: count, dtype: int64
